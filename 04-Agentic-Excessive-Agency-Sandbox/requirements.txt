@@ -1,0 +1,2 @@
+# agency_sandbox — standard library only (ast, builtins, types)
+# No external dependencies required.
